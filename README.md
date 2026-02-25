@@ -66,7 +66,8 @@ Solidity | Yul | Huff | Go | Linux | Hardhat | EVM
 ## 📫 Contact
 
 - GitHub: https://github.com/PhanNam1501
-
+- Gmail: tuannamle256@gmail.com
+  
 ---
 
 > “Low-level understanding builds high-level confidence.”
