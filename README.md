@@ -1,73 +1,84 @@
 # Le Tuan Nam 👋
 
-Smart Contract Developer focused on the EVM stack, with a deep interest in low-level architecture, protocol design, and distributed systems.
+Backend Engineer passionate about Golang, distributed systems, and building infrastructure from first principles.
 
 ---
 
 ## 🧠 About Me
 
-I am a smart contract developer specializing in the Ethereum Virtual Machine ecosystem.  
-My primary focus is understanding how things work at the lowest possible level — from opcodes to protocol architecture.
+I am a backend engineer focused on building reliable, high-performance systems with Go.
 
-Beyond EVM development, I have a strong passion for Golang and long-term research in distributed systems.  
-My goal is to bridge blockchain protocol engineering with deep distributed systems knowledge.
+I enjoy understanding software beyond frameworks—exploring how databases, network protocols, storage engines, and operating systems work internally. My long-term goal is to become a systems engineer capable of designing scalable distributed infrastructure.
 
 ---
 
 ## ⚙️ Core Expertise
 
-### 🔗 EVM & Smart Contract Development
-- Solidity
-- Yul
-- Huff
-- Gas optimization & low-level design
-- EVM internals & opcode-level reasoning
+### 🖥 Backend Development
 
-### 🏗 Systems & Backend
-- Golang
-- Linux fundamentals
-- Memory & process model exploration
-- Persistent storage mechanisms
+* Golang
+* REST APIs
+* Concurrency (Goroutines & Channels)
+* Networking
+* Backend architecture
 
-### 🌐 Long-Term Research Direction
-- Distributed systems architecture
-- Consensus mechanisms
-- Blockchain protocol design
-- Cross-chain communication
-- DeFi protocol mechanics
+### ⚡ Systems Programming
+
+* Linux fundamentals
+* Memory management
+* Processes & Threads
+* File systems
+* TCP/IP networking
+
+### 🗄 Database & Storage
+
+* Redis internals
+* Replication
+* Persistence
+* Storage engine concepts
+* Caching systems
+
+### 🌐 Distributed Systems
+
+* Consensus fundamentals
+* Replication
+* Fault tolerance
+* Distributed architecture
+* Scalability
 
 ---
 
 ## 🚀 Current Focus
 
-- Deepening EVM internals knowledge
-- Writing low-level smart contracts in Yul & Huff
-- Studying distributed systems through Golang
-- Building protocol-level thinking rather than application-only development
+* Building Redis from scratch in Go
+* Deepening Golang backend engineering
+* Studying distributed systems and database internals
+* Learning storage engine design
+* Understanding network protocols at a low level
 
 ---
 
 ## 🛠 Tech Stack
 
-Solidity | Yul | Huff | Go | Linux | Hardhat | EVM
-
+Go | Redis | Linux | Docker | Git | PostgreSQL | MySQL
 
 ---
 
 ## 📚 Engineering Philosophy
 
-- Understand the machine before abstracting it.
-- Build from first principles.
-- Optimize for correctness before optimization for performance.
-- Treat blockchain as a distributed systems problem, not just a Web3 trend.
+* Understand how systems work before using abstractions.
+* Build from first principles.
+* Correctness comes before optimization.
+* Simplicity scales better than complexity.
+* Good software is reliable, maintainable, and observable.
 
 ---
 
 ## 📫 Contact
 
-- GitHub: https://github.com/PhanNam1501
-- Gmail: tuannamle256@gmail.com
-  
+* GitHub: https://github.com/PhanNam1501
+* Gmail: [tuannamle256@gmail.com](mailto:tuannamle256@gmail.com)
+
 ---
 
-> “Low-level understanding builds high-level confidence.”
+> "Build software that lasts, not just software that works."
