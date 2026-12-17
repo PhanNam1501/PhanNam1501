@@ -1,76 +1,54 @@
 # Le Tuan Nam 👋
 
-**Backend Engineer focused on Go, networking, and distributed systems.**
+**Vulnerability Research Engineer focused on low-level systems, reverse engineering, and memory safety.**
 
-I enjoy understanding how systems work beneath the abstractions — from network protocols and concurrency primitives to databases, storage engines, and distributed systems.
+I enjoy understanding how software really behaves beneath the abstractions — from machine code and memory layouts to operating system internals and network protocols.
 
-Rather than only using existing technologies, I like rebuilding simplified versions of them from scratch to understand the design decisions, trade-offs, and failure modes behind real-world infrastructure.
+I'm interested in where a system's assumptions break: why a bug exists, what it takes to trigger it, how far its impact goes, and how to fix it.
 
 ---
 
 ## 🧠 What I'm Focused On
 
-### ⚙️ Backend Engineering
+### 🔍 Vulnerability Research
 
-* Golang
-* Concurrent systems
-* REST APIs
-* Goroutines & Channels
-* Backend architecture
-* Linux-based services
-* Observability
+* Source code auditing (C/C++)
+* Root cause analysis
+* Crash triage
+* Fuzzing & harness writing
+* Attack surface analysis
 
-### 🌐 Networking & Protocols
+### 🧩 Reverse Engineering
 
-* TCP/IP
-* UDP
-* HTTP
-* WebSocket
-* Socket programming
-* Network protocols & serialization
-* Multiplexing / Demultiplexing
-* Streaming systems
+* Static & dynamic binary analysis
+* x86-64 assembly
+* Calling conventions & ABIs
+* Executable formats (ELF, PE)
 
-### 🗄️ Databases & Storage
+### 💥 Binary Exploitation
 
-* Redis internals
-* Replication
-* Pub/Sub
-* Persistence
-* Caching
-* Database architecture
-* Storage engine fundamentals
-* Data structures for high-performance systems
+* Stack & heap memory corruption
+* Use-after-free, type confusion, integer issues
+* Modern mitigations (ASLR, DEP/NX, stack canaries, CFI)
 
-### 🔄 Distributed Systems
+### ⚙️ Low-Level Internals
 
-Currently studying and experimenting with:
-
-* Replication
-* Consensus
-* Fault tolerance
-* Message brokers
-* Distributed communication
-* Scalability
-* Consistency
-* Failure handling
+* Linux & operating system internals
+* Virtual memory & memory allocators
+* Processes, syscalls & the kernel boundary
+* Network protocols & parsers
 
 ---
 
-## 🚀 What I'm Building & Learning
+## 🚀 What I'm Studying
 
-I learn systems by implementing them.
+I learn independently, by reading code, taking binaries apart, and reproducing bugs.
 
-Current areas of exploration:
-
-* Building a Redis-compatible server from scratch in Go
-* Implementing Redis replication and Pub/Sub
-* Exploring Kafka and binary network protocols
-* Studying TCP/UDP and socket programming
-* Learning database and storage engine internals
-* Studying distributed systems and consensus
-* Deepening my understanding of Linux and operating systems
-* Building backend services with production-oriented observability
+* Analyzing public CVEs and reproducing them in lab environments
+* Studying allocator internals and heap behavior
+* Building fuzzing harnesses for parsers and protocol implementations
+* Practicing reverse engineering and exploitation challenges
+* Digging into Linux kernel internals
 
 ---
 
@@ -78,19 +56,15 @@ Current areas of exploration:
 
 **Languages**
 
-Go · C++ · Java · Python · JavaScript/TypeScript
+C · C++ · x86-64 Assembly · Python · Go
 
-**Backend & Systems**
+**Tools**
 
-Go · Redis · PostgreSQL · MySQL · Linux
+GDB · Ghidra · IDA · AFL++ · AddressSanitizer
 
-**Infrastructure**
+**Environment**
 
-Docker · Git · OpenTelemetry
-
-**Currently Exploring**
-
-Distributed Systems · Storage Engines · Network Protocols · Database Internals · Systems Programming
+Linux · Docker · QEMU · Git
 
 ---
 
@@ -100,29 +74,32 @@ I prefer going below the abstraction layer.
 
 Instead of only asking:
 
-> "How do I use it?"
+> "Does it work?"
 
 I like asking:
 
-> "How does it actually work?"
+> "Under what conditions does it stop working?"
 
 That means studying things such as:
 
-* How a socket communicates with the kernel
-* How TCP provides reliable byte-stream delivery
-* How a server handles thousands of concurrent connections
-* How Redis implements replication and persistence
-* How databases organize and persist data
-* How distributed nodes communicate and recover from failures
-* Why a system makes certain consistency and performance trade-offs
+* How source code turns into machine code
+* How memory is allocated, reused, and corrupted
+* How user space communicates with the kernel
+* How parsers handle malformed input
+* Why a crash happens, and whether it has security impact
+* How mitigations work and where their limits are
 
-Building simplified versions of real systems is one of my favorite ways to learn.
+---
+
+## 🌱 Background
+
+I previously worked in backend engineering with Go, networking, and distributed systems — including building a Redis-compatible server from scratch. That experience helps me reason about how real services are designed, and where their attack surfaces lie.
 
 ---
 
 ## 🧭 Long-Term Direction
 
-My goal is to grow from backend engineering into **systems and distributed systems engineering** — eventually designing and building reliable infrastructure where networking, storage, concurrency, and distributed coordination come together.
+My goal is to become a strong vulnerability researcher — able to find meaningful bugs in complex, low-level software, explain them clearly, and help get them fixed through responsible disclosure.
 
 ---
 
@@ -133,4 +110,4 @@ My goal is to grow from backend engineering into **systems and distributed syste
 
 ---
 
-> **Build from first principles. Understand the system. Then optimize it.**
+> **Read the code. Question the assumptions. Understand the bug.**
